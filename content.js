@@ -107,7 +107,7 @@ window.TEAM = {
         {
           name: "Erick Hernandez",
           role: "Robot Design Lead",
-          image: "",
+          image: "Erick.jpg",
           major: "",
           bio: "",
           link: "",
@@ -152,7 +152,7 @@ window.TEAM = {
         {
           name: "Marceline Ciano",
           role: "Videography Lead",
-          image: "Marceline.png",
+          image: "MarcelineUpd.jpg",
           major: "",
           bio: "",
           link: "",
